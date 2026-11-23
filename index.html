@@ -228,14 +228,6 @@
     }
     .btn-aero-secondary:hover { color: var(--aqua-primary); }
 
-    /* Vague animée GPU-only */
-    .wave-divider { width: 100%; overflow: hidden; line-height: 0; margin: -6px 0; opacity: 0.65; }
-    .wave-divider svg { display: block; width: 200%; height: 42px; will-change: transform; animation: waveSlide 16s linear infinite; }
-    @keyframes waveSlide {
-      0% { transform: translate3d(0, 0, 0); }
-      100% { transform: translate3d(-50%, 0, 0); }
-    }
-
     /* =========================================================
        SECTIONS & CARTES LÉGÈRES HAUTE FLUIDITÉ
        ========================================================= */
@@ -490,12 +482,6 @@
     </div>
   </section>
 
-  <div class="wave-divider">
-    <svg viewBox="0 0 1200 60" preserveAspectRatio="none">
-      <path d="M0,30 C150,55 350,5 600,30 C850,55 1050,5 1200,30 L1200,60 L0,60 Z" fill="rgba(255,255,255,0.45)"></path>
-    </svg>
-  </div>
-
   <section id="apropos">
     <div class="container">
       <div class="row align-items-stretch g-4">
@@ -636,7 +622,7 @@
         <div class="aero-select-wrap">
           <label for="select-veille-year"><i class="bi bi-calendar3 me-1"></i> Année :</label>
           <select id="select-veille-year" class="aero-select">
-            <option value="2026" selected>2026 (<span id="opt-2026">26</span>)</option>
+            <option value="2026" selected>2026 (<span id="opt-2026">27</span>)</option>
             <option value="2025">2025 (<span id="opt-2025">21</span>)</option>
           </select>
         </div>
@@ -1228,6 +1214,7 @@
         { date: "06/01/2025", marque: "AMD", sujet: "AMD Ryzen AI Max : Puce portable avec 128 Go de mémoire partagée", impact: "AMD annonce les Ryzen AI Max destinés aux PC fins offrant des performances de station de travail, intégrant jusqu'à 40 unités RDNA 3.5, 50 TOPS de NPU XDNA 2 et 128 Go de mémoire unifiée.", url: "https://www.amd.com/en/blogs/2025/amd-ryzen-ai-max-395-processor-breakthrough-ai-.html", source: "AMD Blog" }
       ],
       2026: [
+        { date: "21/11/2026", marque: "Intel", sujet: "Intel Nova Lake-S (Leak) : Processeur de bureau 28 cœurs repéré à 5,2 GHz", impact: "Un échantillon de la future architecture client Nova Lake-S (28 cœurs : 8 P-Cores, 16 E-Cores et 4 LPE-Cores) avec GPU intégré Intel NVL-S a été repéré sur OpenBenchmarking à 5,20 GHz sur carte mère de référence NVL-S sous Ubuntu 26.04.", url: "https://www.techpowerup.com/355078/28-core-intel-nova-lake-s-appears-in-testing-running-at-5-2-ghz", source: "TechPowerUp" },
         { date: "16/11/2026", marque: "Intel", sujet: "Intel GPU D270 : Nouvelle carte IA avec 480 Go de mémoire", impact: "Intel dévoile la carte GPU D270 (issue de Crescent Island) intégrant calcul double précision, accélération IA et jusqu'à 480 Go de LPDDR5X au format PCIe refroidi par air.", url: "https://videocardz.com/newz/intel-gpu-d270-is-xe3p-crescent-island-card-with-480gb-lpddr5x-memory", source: "VideoCardz" },
         { date: "05/11/2026", marque: "NVIDIA", sujet: "NVIDIA Vera Rubin NVL72 : Supercalculateur IA reliant CPU et GPU", impact: "Dans Vera Rubin NVL72, NVLink-C2C relie de façon cohérente le CPU Vera au GPU Rubin à 1,8 To/s. Chaque CPU embarque jusqu'à 1,5 To de LPDDR5X pour servir de mémoire de contexte à l'IA agentique.", url: "https://developer.nvidia.com/blog/five-ways-nvidia-co-design-maximizes-the-value-of-every-byte-in-the-ai-factory", source: "NVIDIA Technical Blog" },
         { date: "12/10/2026", marque: "Intel", sujet: "Intel Crescent Island : Carte graphique IA avec 480 Go de mémoire", impact: "Intel présente l'accélérateur d'inférence Crescent Island doté de 32 cœurs Xe3P et jusqu'à 480 Go de LPDDR5X pour contourner les pénuries de mémoire HBM.", url: "https://wccftech.com/intel-crescent-island-gpus-32-xe3p-cores-for-agentic-ai-low-cost-lpddr5x-up-to-480-gb", source: "Wccftech" },
